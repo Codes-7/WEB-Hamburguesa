@@ -1,0 +1,317 @@
+$morado:#8566A9;
+$amarillo: #ECBD38;
+$marron: #C67F3E;
+$tablet: 750px;
+$desktop: 1200px;
+
+*{
+    margin: 0px;
+    padding: 0px;
+    outline: 0px;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+.container{
+    max-width: 1920px;
+    margin: 0px auto;
+}
+
+footer{
+    background-color: $morado;
+    color: white;
+    padding: 50px;
+    font-family: "Indie Flower";
+}
+ul li{
+    list-style: none;
+    label{
+        font-size: 16px;
+        font-family: "Varela Round", sans-serif;
+    }
+ }
+ input[type="radio"]:checked{
+    appearance: none;
+    background-color: $morado;
+    width: 15px;
+    height: 15px;
+    border: 1px black solid;
+    border-radius: 50%;
+}
+input[type="checkbox"]:checked{
+    appearance: none;
+    background-color: $morado;
+    width: 15px;
+    height: 15px;
+    border: 1px solid black;
+}
+option{
+    border-radius: 10%;
+    border: 1px solid $morado;
+}
+h3{
+    color: #000;
+    font-family: "Indie Flower";
+    font-size: 30px;
+    line-height: normal;
+    @media only screen and (min-width: $tablet){
+        &{
+            font-size: 36px;
+        }
+    }
+}
+p{
+    color: #000;
+    font-family: "Varela Round", sans-serif;
+    font-size: 20px;
+    font-style: normal;
+    line-height: normal;
+}
+.flexi{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.col-m-3{width: 25%}
+.col-m-6{width: 50%}
+.col-m-9{width: 75%}
+.col-m-12{width: 100%}
+.oculto{
+    display: none;
+}
+
+.w100{
+    width: 100%;
+    margin: auto;
+}
+.w80{
+    width: 80%;
+    margin: auto;
+}
+.w60{
+    width: 60%;
+    margin: auto;
+}
+.p10{
+    padding: 10px;
+}
+.p20{
+    padding: 20px;
+}
+.p50{
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.pt50{
+    padding-top: 50px;
+}
+.pt20{
+    padding-top: 20px;
+}
+.mt20{
+    margin-top: 20px;
+}
+.mt50{
+    margin-top: 50px;
+}
+.mb20{
+    margin-bottom: 20px;
+}
+.mb50{
+    margin-bottom: 50px;
+}
+.pl20{
+    padding-left: 20px;
+}
+.pr20{
+    padding-right: 20px;
+}
+.txtfooter{
+    color: white;
+    font-family: "Indie Flower";
+    text-align: center;
+}
+.txt_receta{
+    font-size: 16px;
+    font-family: "Varela Round", sans-serif;
+}
+.txt_pedido{
+    font-size: 16px;
+    font-family: "Varela Round", sans-serif;
+    padding: 10px;
+}
+.txtblanco{
+    color: white;
+}
+.tit{
+    background-color: $morado;
+    padding: 0px;
+  
+}
+.total{
+    border: 1px solid black;
+   
+    height: 100%;
+    align-items: center;
+}
+
+.foxholder-form__input--effect-15.is-active+label,.foxholder-form__input--effect-15:focus+label,.foxholder-form__textarea--effect-15.is-active+label,.foxholder-form__textarea--effect-15:focus+label {
+    background: $marron;
+    color: #fff;
+    padding-left: 0
+}
+
+.foxholder-form__input--effect-15.is-active+label:after,.foxholder-form__input--effect-15.is-active+label:before,.foxholder-form__input--effect-15:focus+label:after,.foxholder-form__input--effect-15:focus+label:before,.foxholder-form__textarea--effect-15.is-active+label:after,.foxholder-form__textarea--effect-15.is-active+label:before,.foxholder-form__textarea--effect-15:focus+label:after,.foxholder-form__textarea--effect-15:focus+label:before {
+    border-left-color: $marron
+}
+
+.foxholder-form__input--effect-15.is-active+label:before,.foxholder-form__input--effect-15:focus+label:before,.foxholder-form__textarea--effect-15.is-active+label:before,.foxholder-form__textarea--effect-15:focus+label:before {
+    border-top-color: $marron
+}
+
+.foxholder-form__input--effect-15.is-active+label:after,.foxholder-form__input--effect-15:focus+label:after,.foxholder-form__textarea--effect-15.is-active+label:after,.foxholder-form__textarea--effect-15:focus+label:after {
+    border-bottom-color: $marron
+}
+
+.fondo2{
+    height: 50vh;
+    padding: 50px;
+    background-image: url("../img/tubur.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    
+    @media only screen and (min-width: $tablet){
+        &{
+            padding-top: 100px;
+            height: 50vh; 
+        }
+    }
+}
+.fondo_amarillo{
+    background-color: $amarillo;
+    width: 100%;   
+}
+.fondo_marron{
+    background-color: #F4E2C3;
+}
+.fondo_morado{
+    background-color: $morado;
+}
+nav{
+    width: 100%;
+    padding: 5px;
+    background-color: $morado;
+    ul{
+        display: flex;
+        text-align: center;
+        justify-content: center;
+        width: 100%;
+        list-style: none;
+        a{
+            font-family: "Indie Flower";
+            text-align: center;
+            font-size: 25px;
+            display: block;
+            padding: 10px 10px;
+            text-decoration: none;
+            color: white;
+        }
+        :hover{
+            background-color: $amarillo;
+            color: white;
+            width: 150px;
+        }
+    }
+
+}
+.btn1{
+    display: block; 
+    width: 275px;
+    font-family: "Varela Round", sans-serif;
+    font-size: 20px;
+    padding: 10px 10px;
+    background-color: $morado;
+    text-align: center;
+    border: none;
+    text-decoration: none;
+    color: white; 
+   
+}
+.btn2{
+    display: block; 
+    width: 150px;
+    font-family: "Varela Round", sans-serif;
+    font-size: 20px;
+    padding: 10px 10px;
+    background-color: $morado;
+    text-align: center;
+    border: none;
+    text-decoration: none;
+    color: white; 
+    margin:auto;
+    @media only screen and (min-width: $tablet){
+        &{
+            align-items: start;
+            margin: 0px;
+        }
+    }
+}
+.btn3{
+    display: block; 
+    width: 150px;
+    font-family: "Varela Round", sans-serif;
+    font-size: 20px;
+    padding: 10px 10px;
+    background-color: $morado;
+    text-align: center;
+    border: none;
+    text-decoration: none;
+    color: white; 
+    margin:auto;
+}
+#f1,#f2,#f3,#f4{
+    opacity: 0.5;
+    cursor: pointer;
+    display: inline-block;
+   }
+@media (min-width: $tablet){
+    .col-t-1{width: 8.33%;}
+	.col-t-2{width: 16.66%}
+	.col-t-3{width: 25%}
+	.col-t-4{width: 33%}
+	.col-t-5{width: 41%}
+	.col-t-6{width: 50%}
+	.col-t-7{width: 58.33%}
+	.col-t-8{width: 66%}
+	.col-t-9{width: 75%}
+	.col-t-10{width: 83.33%}
+	.col-t-11{width: 91.66%}
+	.col-t-12{width: 100%}
+    .mb-t-20{
+        margin-bottom: 20px;
+    }
+    .mb-t-50{
+        margin-bottom: 50px;
+    }
+    .p_bcol{
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+    .w-t-60{
+        width: 60%;
+    }
+}
+@media(min-width: $desktop){
+.col-1{width: 8.33%;}
+.col-2{width: 16.66%}
+.col-3{width: 24%}
+.col-4{width: 33%}
+.col-5{width: 41.66%}
+.col-6{width: 50%}
+.col-7{width: 58.33%}
+.col-8{width: 66.66%}
+.col-9{width: 75%}
+.col-10{width: 83.33%}
+.col-11{width: 91.66%}
+.col-12{width: 100%}
+}

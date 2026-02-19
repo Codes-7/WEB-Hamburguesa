@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MaiBurger</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=Varela+Round&display=swap" rel="stylesheet">
+    
+    <script src="js/jquery-3.7.1.js"></script>
+    <script src="js/foxholder.js"></script>
+    <script src="js/hamburguesa.js"></script>
+  
+    <link rel="stylesheet" href="css/foxholder-styles.css">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1 class="oculto">Hamburguesería Donostia</h1>
+       
+        <nav class="d-none d-lg-block">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="pedido.html">Tu Burger</a></li>
+                <li><a href="">Galería</a></li>
+                <li><a href="">Contacto</a></li>
+            </ul>
+        </nav>
+        <nav class="navbar fondo_morado fixed-top d-block d-lg-none">
+            <div class="container-fluid">
+                <img src="" alt="">
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="offcanvas offcanvas-end fondo_morado" tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+                <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">
+                  
+                </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                    <li class="nav-item">
+                    <a class="nav-link txtblanco" aria-current="page" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link txtblanco" href="pedido.html">Tu Burger</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link txtblanco" aria-current="page" href="#">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link txtblanco" href="#">Contacto</a>
+                    </li>
+                </ul>
+                </div>
+            </div>
+            </div>
+        </nav>
+        <div class="fondo2"></div>
+    </header>
+    <main>
+<section class="flexi w60 text-center p50">
+    <article class="col-m-12 col-8">
+        <h3 class="pt20">PAN</h3>
+        <select name="" id="" class="pan">
+                <option value="0" id="Tradicional">Tradicional</option>
+                <option value="1" id="Cristal">Cristal(1€)</option>
+                <option value="1" id="Integral">Integral(1€)</option>
+                <option value="1.5" id="Centeno">Centeno (1,50€)</option>
+                <option value="1.5" id="Brioche">Brioche (1,50€)</option>
+        </select>
+        <h3 class="pt20">CARNE</h3>
+        <select name="" id="" class="carne">
+            <option value="0" id="sel">Selecciona tipo de carne</option>
+            <option value="1" id="pollo">Pollo (1€)</option>
+            <option value="2.5" id="ternera">Ternera(2,50€)</option>
+            <option value="3" id="cerdo">Cerdo(3€)</option>
+            <option value="3.5" id="angus">Angus (3,50€)</option>
+            <option value="5" id="chuleta">Chuleta (5€)</option>
+        </select>
+        <h3 class="pt20">PATATAS</h3>
+        <ul class="patatas">
+            <li class="check">
+                <input type="checkbox" value="1" name="patatas" id="normales">
+                <label for="Normales">Normales (1€)</label>
+            </li>
+            <li class="check">
+                <input type="checkbox" value="1.50" name="patatas" id="delux">
+                <label for="Delux">Delux (1,50€)</label>
+            </li>
+        </ul>
+        <h3 class="pt20">BEBIDAS</h3>
+        <ul class="bebidas">
+            <li class="check">
+                <input type="radio" value="0" name="bebidas" id="agua" checked>
+                <label for="Agua">Agua</label>
+            </li>
+            <li class="check">
+                <input type="radio" value="0" name="bebidas" id="coca-cola">
+                <label for="Coca cola">Coca cola</label>
+            </li>
+            <li class="check">
+                <input type="radio" value="0" name="bebidas" id="cerveza">
+                <label for="Cerveza">Cerveza</label>
+            </li>
+        </ul>
+        <h3 class="p10">INGREDIENTES</h3>        
+        <ul class="ingredientes">
+            <li class="check">
+                <input type="checkbox" value="1" name="ingredientes" id="queso-cheedar">
+                <label for="Queso cheedar">Queso cheedar (1€)</label>
+            </li>
+            <li class="check">
+                <input type="checkbox" value="1" name="ingredientes" id="queso-azul">
+                <label for="Queso azul">Queso azul (1€)</label>
+            </li>
+            <li class="check">
+                <input type="checkbox" value="1.20" name="ingredientes" id="queso-cabra">
+                <label for="Queso cabra">Queso cabra (1,20€)</label>
+            </li>
+            <li class="check">
+                <input type="checkbox" value="0.20" name="ingredientes" id="lechuga">
+                <label for="Lechuga">Lechuga (0,20€)</label>
+            </li>
+            <li class="check">
+                <input type="checkbox" value="0.20" name="ingredientes" id="tomate">
+                <label for="Tomate">Tomate (0,20€)</label>
+            </li>
+            <li class="check">
+                <input type="checkbox" value="1" name="ingredientes" id="cebolla-caramelizada">
+                <label for="Cebolla caramelizada">Cebolla caramelizada (1€)</label>
+            </li>
+            <li class="check">
+                <input type="checkbox" value="2.5" name="ingredientes" id="pimientos">
+                <label for="Pimientos">Pimientos (2,5€)</label>
+            </li>
+            <li class="check">
+                <input type="checkbox" value="1.50" name="ingredientes" id="bacon">
+                <label for="Bacon">Bacon (1,50€)</label>
+            </li>
+            <li class="check">
+                <input type="checkbox" value="1.20" name="ingredientes" id="aguacate">
+                <label for="Aguacate">Aguacate (1,20€)</label>
+            </li>
+            <li class="check">
+                <input type="checkbox" value="1.20" name="ingredientes" id="huevo">
+                <label for="Huevo">Huevo (1,20€)</label>
+            </li>
+        </ul>
+    </article>
+    <article class="col-m-12 col-4">
+        <div class="total">
+            <div class="tit">
+                <h3 class="txtblanco">Tu hamburguesa personalizada</h3>
+            </div>
+            <p class="txt_pedido"> Pan:  <span id="txtpan">Tradicional</span></p> 
+            <p class="txt_pedido"> Carne: <span id="txtcarne"></span></p>
+            <p class="txt_pedido">Patatas: <span id="txtpatatas">Sin patatas</span></p>   
+            <p class="txt_pedido">Ingredientes: <span id="txting"> Sin Ingredientes </span></p> 
+            <p class="txt_pedido">TOTAL <br><br> <span id="tot-importe">4</span>€</p>
+            <button type="button" class="btn3" data-bs-toggle="modal" data-bs-target="#exampleModal" onclick="pedir()">Pagar</button>
+
+            <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                  <div class="modal-content">
+                    <div class="modal-body">
+                     <p id="txt"></p>
+                    </div>
+                    <div class="modal-footer">
+                      <button type="button" class="btn3" data-bs-dismiss="modal" onclick="pedir()">Confirmar</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+           
+          
+        </div>
+    </article>
+</section>
+
+
+<!--  <section class="flexi">
+        <article class="col-6">
+            <img src="" alt="">
+        </article>
+        <article class="col-6">
+            <div class="flexi">
+                <div class="col-4">
+                    <h3>PAN</h3>
+                    <select name="" id="" class="pan">
+                            <option value="0" id="Tradicional">Tradicional</option>
+                            <option value="1" id="Cristal">Cristal(1€)</option>
+                            <option value="1" id="Integral">Integral(1€)</option>
+                            <option value="1.5" id="Centeno">Centeno (1,50€)</option>
+                            <option value="1.5" id="Brioche">Brioche (1,50€)</option>
+                    </select>
+                </div>
+                <div class="col-4">
+                    <h3>CARNE</h3>
+                    <ul class="carne">
+                        <li class="check">
+                            <input type="radio" value="1" name="carne" id="pollo" checked>
+                            <label for="Pollo">Pollo (1€)</label>
+                        </li>
+                        <li class="check">
+                            <input type="radio" value="2.50" name="carne" id="ternera">
+                            <label for="Ternera">Ternera (2,50€)</label>
+                        </li>
+                        <li class="check">
+                            <input type="radio" value="3" name="carne" id="cerdo">
+                            <label for="Cerdo">Cerdo (3€)</label>
+                        </li>
+                        <li class="check">
+                            <input type="radio" value="3.50" name="carne" id="angus">
+                            <label for="Angus">Angus (3,50€)</label>
+                        </li>
+                        <li class="check">
+                            <input type="radio" value="5" name="carne" id="Chuleta">
+                            <label for="Chuleta">Chuleta (5€)</label>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-4">
+                    <h3>PATATAS</h3>
+                    <ul class="patatas">
+                        <li class="check">
+                            <input type="checkbox" value="1" name="patatas" id="normales">
+                            <label for="Normales">Normales (1€)</label>
+                        </li>
+                        <li class="check">
+                            <input type="checkbox" value="1.50" name="patatas" id="delux">
+                            <label for="Delux">Delux (1,50€)</label>
+                        </li>
+                    </ul>
+                    <h3>BEBIDAS</h3>
+                    <ul class="bebidas">
+                        <li class="check">
+                            <input type="radio" value="0" name="bebidas" id="agua" checked>
+                            <label for="Agua">Agua</label>
+                        </li>
+                        <li class="check">
+                            <input type="radio" value="0" name="bebidas" id="coca-cola">
+                            <label for="Coca cola">Coca cola</label>
+                        </li>
+                        <li class="check">
+                            <input type="radio" value="0" name="bebidas" id="cerveza">
+                            <label for="Cerveza">Cerveza</label>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-8">
+                    <h3>INGREDIENTES</h3>
+                    <div class="flexi">
+                        <div class="col-6">
+                            <ul class="ingredientes">
+                                <li class="check">
+                                    <input type="checkbox" value="1" name="ingredientes" id="queso-cheedar">
+                                    <label for="Queso cheedar">Queso cheedar (1€)</label>
+                                </li>
+                                <li class="check">
+                                    <input type="checkbox" value="1" name="ingredientes" id="queso-azul">
+                                    <label for="Queso azul">Queso azul (1€)</label>
+                                </li>
+                                <li class="check">
+                                    <input type="checkbox" value="1.20" name="ingredientes" id="queso-cabra">
+                                    <label for="Queso cabra">Queso cabra (1,20€)</label>
+                                </li>
+                                <li class="check">
+                                    <input type="checkbox" value="0.20" name="ingredientes" id="lechuga">
+                                    <label for="Lechuga">Lechuga (0,20€)</label>
+                                </li>
+                                <li class="check">
+                                    <input type="checkbox" value="0.20" name="ingredientes" id="tomate">
+                                    <label for="Tomate">Tomate (0,20€)</label>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-6">
+                            <ul class="ingredientes">
+                                <li class="check">
+                                    <input type="checkbox" value="1" name="ingredientes" id="cebolla-caramelizada">
+                                    <label for="Cebolla caramelizada">Cebolla caramelizada (1€)</label>
+                                </li>
+                                <li class="check">
+                                    <input type="checkbox" value="2.5" name="ingredientes" id="pimientos">
+                                    <label for="Pimientos">Pimientos (2,5€)</label>
+                                </li>
+                                <li class="check">
+                                    <input type="checkbox" value="1.50" name="ingredientes" id="bacon">
+                                    <label for="Bacon">Bacon (1,50€)</label>
+                                </li>
+                                <li class="check">
+                                    <input type="checkbox" value="1.20" name="ingredientes" id="aguacate">
+                                    <label for="Aguacate">Aguacate (1,20€)</label>
+                                </li>
+                                <li class="check">
+                                    <input type="checkbox" value="1.20" name="ingredientes" id="huevo">
+                                    <label for="Huevo">Huevo (1,20€)</label>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <h3>SALSAS</h3>
+                    <ul class="salsas">
+                        <li class="check">
+                            <input type="checkbox" value="1" name="salsas" id="salsa-queso">
+                            <label for="Salsa de queso">Salsa de queso (1€)</label>
+                        </li>
+                        <li class="check">
+                            <input type="checkbox" value="1.50" name="salsas" id="guacamole">
+                            <label for="Guacamole">Guacamole (1,50€)</label>
+                        </li>
+                        <li class="check">
+                            <input type="checkbox" value="0.75" name="salsas" id="bbq">
+                            <label for="BBQ">BBQ (0,75€)</label>
+                        </li>
+                        <li class="check">
+                            <input type="checkbox" value="0.75" name="salsas" id="picante">
+                            <label for="Picante">Picante (0,75€)</label>
+                        </li>
+                        <li class="check">
+                            <input type="checkbox" value="0.75" name="salsas" id="mostaza-miel">
+                            <label for="Mostaza y miel">Mostaza y miel (0,75€)</label>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="total">
+                <p>TOTAL <br><br> <span id="tot-importe">4</span>€</p>
+                <p> Pan:  <span id="txtpan">Tradicional</span></p> 
+                <p> Carne: <span id="txtcarne">Pollo plancha</span></p>
+                <p>Patatas: <span id="txtpatatas">Sin patatas</span></p>   
+                <p>Ingredientes: <span id="txting"> Sin Ingredientes </span></p> 
+            </div>
+        </article>
+    </section> -->
+   
+    </main>
+    <footer class="flexi">
+        <div class="col-m-12 col-4">
+            <p class="txtfooter">MaiBur</p>
+            <p class="txtfooter">Edificio Tolosa, barrio de Igara 20</p>
+            <p class="txtfooter">20010 Donostia</p>
+            <p class="txtfooter">666 555 777</p>
+            <p class="txtfooter">pedidos@maxibur.com</p>
+        </div>
+        <div class="col-m-12 col-4 txtblanco">
+            <p class="txtfooter">Política de privacidad</p>
+            <p class="txtfooter">Aviso legal</p>
+            <p class="txtfooter">Política de cookies</p>
+        </div>
+        <div class="col-m-12 col-4">
+            <form class="formcon">
+                <input type="text" placeholder="Nombre" required >
+                <input type="email" placeholder="Email" required >
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </footer>
+    <script src="js/hamburguesa.js"></script>
+    <script>
+        jQuery('.formcon').foxholder({
+    placeholderDemo: 15,
+    buttonDemo: 5 
+  });
+  $(function(){   
+    $("#txt1").hide();
+    $("#arriba").click(function(){
+    $("#txt1").slideToggle(1000)
+ })
+  })
+
+    </script>
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

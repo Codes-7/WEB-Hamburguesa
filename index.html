@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MaiBurger</title>
+   
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=Varela+Round&display=swap" rel="stylesheet">
+    
+    <script src="js/jquery-3.7.1.js"></script>
+    <script src="js/foxholder.js"></script>
+    <script src="js/hamburguesa.js"></script>
+  
+    <link rel="stylesheet" href="css/foxholder-styles.css">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1 class="oculto">Hamburguesería Donostia</h1>
+       
+        <nav class="d-none d-lg-block">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="pedido.html">Tu Burger</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <nav class="navbar fondo_morado fixed-top d-block d-lg-none">
+            <div class="container-fluid">
+                <img src="" alt="">
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="offcanvas offcanvas-end fondo_morado" tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+                <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">
+                  
+                </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                    <li class="nav-item">
+                    <a class="nav-link txtblanco" aria-current="page" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link txtblanco" href="pedido.html">Tu Burger</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link txtblanco" aria-current="page" href="#">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link txtblanco" href="#">Contacto</a>
+                    </li>
+                </ul>
+                </div>
+            </div>
+            </div>
+        </nav>
+ 
+            <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="img/index1.jpg" class="d-block" width="100%" alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="img/index2.jpg" class="d-block" width="100%"  alt="...">
+                  </div>
+                  <div class="carousel-item">
+                    <img src="img/index3.jpg" class="d-block" width="100%"  alt="...">
+                  </div>
+                </div>
+              </div>
+    
+    </header>
+    <main>
+        <section class="fondo_marron">
+            <h2 class="oculto">Personaliza tu hamburguesa</h2>
+            <div class="flexi w80 p20">
+                <article class="col-m-12 col-6 ">
+                    <img src="img/tuburger.jpg" height="100%" width="100%"  alt="">
+                </article>
+                <article class="col-m-12 col-6 p50 pl20 text-center text-md-start">
+                    <h3 class="p10">¿Nirvana o infierno?</h3>
+                    <p class="mt20">Los días en los que nos reuníamos toda la familia en casa de mis abuelos han sido de esos recuerdos que siempre me sacan una sonrisa. </p>
+                    <p class="mt20">De ellos aprendí que crear una hamburguesa se puede convertir en un juego. Y que dependiendo lo que elijas puedes sentir el nirvana explotando en tu boca o el mismisimo infierno.</p>
+                    <p class="mt20">¿Jugamos?</p>
+                    <a href="pedido.html" class="btn1">Crea TU hamburguesa</a>
+                </article>
+              
+            </div>
+        
+        </section>
+        <section id="contacto" class="fondo_amarillo">
+            <h2 class="oculto">Trabaja con nosotros</h2>
+            <div class="flexi w80">
+                <article class="col-m-12 col-6 p50 text-center text-md-start">
+                    <h3 class="p10">Únete al equipo</h3>
+                    <p class="mt20">Hace unos años un tipo vino a por su pedido y me dijo que ojalá poder trabajar conmigo.</p>
+                    <p class="mt20">Ahora somos como Quijote y Sancho. Y estamos buscando a alguien que se sume a esta aventura.</p>
+                    <div class="flexi mt20">
+                        <div class="col-6">
+                            <p>¿Te unes?</p>
+                        </div>
+                        <div id="arriba" class="col-6">
+                            <img src="img/circulo-de-flecha.png" width="10%" alt="">
+                        </div>
+                        
+                    </div>
+                   
+                   <div id="txt1">
+                    <form class="formcon">
+                        <input type="text" placeholder="Nombre" required >
+                        <input type="text" placeholder="Teléfono" required >
+                        <input type="email" placeholder="Email" required >
+                        <textarea id="msg-3" placeholder="Message"></textarea>
+                        <button type="submit">Enviar</button>
+                    </form>
+                   </div>
+                </article>
+                <article class="col-m-12 col-6">
+                     <div class="flexi">
+                        <div class="col-6">
+                            <img src="img/bur5.jpg" width="100%" height="100%" alt="">
+                        </div>
+                        <div class="col-6">
+                            <img src="img/bur4.jpg" width="100%" height="50%" alt="">
+                            <img src="img/bur3.jpg" width="100%" height="50%" alt="">
+                        </div>
+                     </div>
+                </article>
+            </div>
+        </section>
+        <section class="fondo_marron">
+            <h2 class="oculto">Nuestra receta de hamburguesa</h2>
+            <div class="flexi w80 p20">
+                <article class="col-m-12 col-6">
+                    <img src="img/receta.png" width="100%" height="100%" alt="">
+                </article>
+                <article class="col-m-12 col-6 p50 pl20 text-center text-md-start">
+                    <h3>El secreto está en la receta</h3>
+                    <p>Una vez utilizamos un dado para montar la hamburguesa y nos quedó una rellena de vicio. Te voy a contar el secreto. Tú decides qué hacer luego con él.</p>
+                    <button type="button" class="btn2" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                        LA receta
+                    </button>
+    
+                    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                        <div class="modal-dialog">
+                          <div class="modal-content">
+                            <div class="modal-header">
+                              <h1 class="modal-title fs-5 txt-modal" id="exampleModalLabel">Una vez utilizamos un dado para montar una hamburguesa y nos quedó de vicio. Espera, que te cuento lo que mezclamos. Tú decides qué hacer luego.</h1>
+                              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                              <p class="txt_receta">INGREDIENTES:</p> 
+                              <li class="txt_receta">4 hamburguesas</li> 
+                              <li class="txt_receta">sal y pimienta</li>
+                              <li class="txt_receta">4 lonchas de queso pepper jack o similar</li>
+                              <li class="txt_receta">2 aguacates maduros</li>
+                              <li class="txt_receta">1/4 taza tomates cherry, picados</li>
+                              <li class="txt_receta">1 jalapeño, picado</li>
+                              <li class="txt_receta">zumo de 1 lima</li>
+                              <li class="txt_receta">4 panes de hamburguesa</li> <br>
+                                <p class="txt_receta">1. Calienta la parrilla o la plancha a temperatura alta. Sazona las hamburguesas con sal y pimienta, y cocina unos 6 minutos por lado. Agrega el queso y deja que se derrita, 1 minuto. <br><br>
+                                2. Mientras tanto, en un tazón grande, tritura los aguacates. Agrega los tomates, los jalapeños y el zumo de limón, y sazone con sal. <br><br>
+                                3. Monta la hamburguesa con el guacamole y rodajas de jalapeños para un extra de picante.</p> 
+                            </div>
+                            <div class="modal-footer">
+                              <button type="button" class="btn2" data-bs-dismiss="modal">Cerrar</button>
+                              
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                </article>
+            </div>
+                <article id="galeria" class="flexi w100 mt20">
+                    <img class="p10" id="f1" src="img/gal1.jpg" width="25%" alt="">
+                    <img class="p10" id="f2" src="img/gal2.jpg" width="25%"  alt="">
+                    <img class="p10" id="f3" src="img/gal3.jpg" width="25%"  alt="">
+                    <img class="p10" id="f4" src="img/gal4.jpg" width="25%"  alt="">
+                </article>
+           
+   
+        </section>
+    </main>
+    <footer class="flexi">
+        <div class="col-m-12 col-4">
+            <p class="txtfooter">MaiBur</p>
+            <p class="txtfooter">Edificio Tolosa, barrio de Igara 20</p>
+            <p class="txtfooter">20010 Donostia</p>
+            <p class="txtfooter">666 555 777</p>
+            <p class="txtfooter">pedidos@maxibur.com</p>
+        </div>
+        <div class="col-m-12 col-4 txtblanco">
+            <p class="txtfooter">Política de privacidad</p>
+            <p class="txtfooter">Aviso legal</p>
+            <p class="txtfooter">Política de cookies</p>
+        </div>
+        <div class="col-m-12 col-4">
+         <form class="formcon">
+                <input id="nom" type="text" placeholder="Nombre" required >
+                <input id="ema" type="email" placeholder="Email" required >
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </footer>
+
+    <script>
+        jQuery('.formcon').foxholder({
+    placeholderDemo: 15,
+    buttonDemo: 5 
+  });
+  $(function(){   
+    $("#txt1").hide();
+    $("#arriba").click(function(){
+    $("#txt1").slideToggle(1000)
+ })
+  })
+
+    </script>
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
